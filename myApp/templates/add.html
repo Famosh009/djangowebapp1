@@ -1,0 +1,6 @@
+<h1>Yeni üzv əlavə et</h1>
+<form action="{% url 'addrecord' %}" method="post">
+  {% csrf_token %} ad: <input type="text" name="firstname" /><br /><br />
+  soyad: <input type="text" name="lastname" /><br /><br />
+  <input type="submit" value="əlavə et" />
+</form>

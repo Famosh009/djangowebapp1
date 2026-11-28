@@ -1,0 +1,12 @@
+<table border="1">
+  {% for m in members %}
+  <tr>
+    <td>{{m.id}}</td>
+    <td>{{m.firstname}}</td>
+    <td>{{m.lastname}}</td>
+    <td><a href="{% url 'update' m.id %}">Update</a></td>
+    <td><a href="{% url 'delete' m.id %}">Delete</a></td>
+  </tr>
+  {% endfor %}
+</table>
+<a href="{% url 'add' %}">Yeni əlavə et</a>

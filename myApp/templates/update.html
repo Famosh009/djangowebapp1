@@ -1,0 +1,12 @@
+<h1>Üzv məlumatını yenilə</h1>
+<form action="{% url 'updaterecord' member.id %}" method="post">
+  {% csrf_token %} ad:
+  <input
+    type="text"
+    name="firstname"
+    value="{{member.firstname}}"
+  /><br /><br />
+  soyad:
+  <input type="text" name="lastname" value="{{member.lastname}}" /><br /><br />
+  <input type="submit" value="yadda saxla" />
+</form>
